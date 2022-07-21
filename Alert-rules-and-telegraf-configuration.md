@@ -1,6 +1,5 @@
 ## # Publish all metrics to /metrics for Prometheus to scrape
 
-# Publish all metrics to /metrics for Prometheus to scrape
 
 [[outputs.prometheus_client]]
 
